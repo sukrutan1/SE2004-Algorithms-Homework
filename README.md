@@ -159,7 +159,7 @@ else:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/algorithms-lab.git
+git clone https://github.com/sukrutan1/SE2004-Algorithms-Homework.git
 cd algorithms-lab
 
 # Run any scenario directly
